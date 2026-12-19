@@ -19,7 +19,10 @@ The defense also flips who is at fault. The pillow was not keeping him in
 bed; he is the one who bolted before the work was done. Saving "fix the
 back" for the final words gives the line its picture at the last possible
 moment: a man rushing out the door with a haircut that is neat in front
-and a disaster behind, and a barber still holding the scissors.
+and a disaster behind, and a barber still holding the scissors. Because
+the punchline lands on those last words, the reader only sees the uneven
+back of his head at the instant the line ends, which is what makes the
+image stick.
 
 ## How to run
 

@@ -6,7 +6,10 @@ claims it was still cutting his hair when he jumped up and left. That
 reframes bedhead, the flattened and sticking-up mess everyone wakes with,
 as an unfinished haircut rather than evidence of oversleeping. The proof
 of the story is sitting right on his head for anyone to see, and the
-defense is not that the job was done, but that it was interrupted.
+defense is not that the job was done, but that it was interrupted. The
+first mirror he passes that morning corroborates the whole story, because
+the bedhead staring back at him is exactly the physical evidence an
+interrupted haircut would leave behind.
 
 The punchline is saved for the very end: "fix the back" lands last, so
 the reader pictures the lopsided, half-finished result only after the
